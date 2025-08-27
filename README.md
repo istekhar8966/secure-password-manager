@@ -15,7 +15,7 @@ A simple, secure, command-line based password manager built with Python. It oper
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repo-url>
+    git clone [<your-repo-url>](https://github.com/istekhar8966/secure-password-manager.git)
     cd secure-password-manager
     ```
 
